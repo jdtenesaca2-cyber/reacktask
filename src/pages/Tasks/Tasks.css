@@ -1,0 +1,39 @@
+.tasks-page {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+.tasks-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--text);
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.tasks-counter {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.tasks-error {
+  text-align: center;
+  color: #ef4444;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 12px 20px;
+  max-width: 500px;
+  margin: 0 auto 16px;
+  font-size: 14px;
+}
+
+.tasks-loading {
+  text-align: center;
+  color: var(--text-muted);
+  margin-top: 32px;
+  font-size: 15px;
+}
